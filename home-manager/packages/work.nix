@@ -4,6 +4,7 @@ with pkgs;
   _1password-cli
   awscli2
   saml2aws
+  ssm-session-manager-plugin
   granted
   kubectl
   docker
@@ -14,7 +15,7 @@ with pkgs;
   jira-cli-go
   datadog-pup
 ]
-++ lib.optionals stdenv.isDarwin [
+++ lib.optionals stdenv.hostPlatform.isDarwin [
   pkgs.brewCasks.docker-desktop
   pkgs.brewCasks.tunnelblick
 ]
