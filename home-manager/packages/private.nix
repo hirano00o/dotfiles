@@ -8,7 +8,7 @@ with pkgs;
   bitwarden-desktop
   cloudflared
   scrcpy
-  ffmpeg-full
+  ffmpeg
   slack
   zoom-us
   antigravity-cli
@@ -23,7 +23,7 @@ with pkgs;
   (pkgs.brewCasks.google-gemini.overrideAttrs (old: {
     src = fetchurl {
       url = builtins.head old.src.urls;
-      hash = "sha256-mzWr/7iqWZHXUJTRN2LL44q0GgGvVidhf2itT9VduxY=";
+      hash = "sha256-NzkCN+OOS7tWVJ1f70p2vKnZku3iR+PNsOKKPrpvtQY=";
     };
   }))
 ]
