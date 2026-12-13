@@ -12,6 +12,7 @@ with pkgs;
   slack
   zoom-us
   antigravity-cli
+  cf
 
   # kubernetes tools
   kubernetes-helm
