@@ -27,4 +27,5 @@ with pkgs;
       hash = "sha256-NzkCN+OOS7tWVJ1f70p2vKnZku3iR+PNsOKKPrpvtQY=";
     };
   }))
+  pkgs.brewCasks.claude-duet
 ]
